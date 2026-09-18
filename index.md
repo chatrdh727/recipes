@@ -42,6 +42,9 @@ title: Recipes
 - [Taiwanese Beef Noodle Soup](https://thewoksoflife.com/taiwanese-beef-noodle-soup-instant-pot/)
 - [Thai Soup With Corn & Zucchini](https://instantpoteats.com/instant-pot-thai-soup-with-corn-zucchini/#recipe)
 
+# Wok
+- [Pork with String Beans](https://www.seriouseats.com/easy-stir-fried-pork-with-string-beans-recipe)
+
 # Oven
 - [Banana Bread](https://natashaskitchen.com/banana-bread-recipe-video/)
 - [Easy Baked Chicken Thighs](https://www.thekitchn.com/how-to-cook-chicken-thighs-recipe-23575992)
